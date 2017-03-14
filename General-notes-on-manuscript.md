@@ -1,0 +1,15 @@
+Notes from chatting with Iñaki on 13 Feb 2017:
+
+- Submit Oeno One (all open source, but not too expensive)
+
+- For paper, work on ONLY varieties that ended up in experiment (or all varieties we planned to put it into experiments)
+
+- Go through all methods, then table of how many of each var (studied) reached flowering
+
+- For those that reached flowering, we did experiment.
+
+- Big findings: which and how much different vars reached flowering (and why maybe some did not); and response to high temperatures. 
+
+- Note that the stem length is interesting! We should plot that. (N leaves ~ time and stem length versus time and in which chambers)
+
+- Check our results against Fig 2 in Londo and Johnson 2014 (calculate our chilling hours and see if we fit on graph)
