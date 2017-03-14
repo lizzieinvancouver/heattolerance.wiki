@@ -1,4 +1,6 @@
-Notes from chatting with Iñaki on 13 Feb 2017:
+## Decide on journal ... 
+
+## Notes from chatting with Iñaki on 13 Feb 2017:
 
 - Submit Oeno One (all open source, but not too expensive)
 
