@@ -54,4 +54,6 @@ Try to extract means from model and plot on ggplot .... OR figure out how to plo
 
 (5) Repeat as above for leaf number change.
 
+(6) And! Repeat as above for 50% flowering.
+
 ### Figure out how to visualize differences between stems in flowering, caps, stem, leaves etc.
