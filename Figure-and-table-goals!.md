@@ -33,13 +33,23 @@ Dotplot and boxplots by treatment.
 ## Update as of 20 April 2017
 
 See chambgraphs.R notes ...
+
 (1) Update figure noted as (a) with:
+
 Extend y axis to -1.
+
 Calculate an Anova on data by treat ... (install the car package!)
+
 myobject <- lm(capfall_mean~Treat, data=XXX)
+
 Anova(myobject)
-Try to extract means from model and plot on ggplot .... OR figure out how to plot means on geom_point
+
+Try to extract means from model and plot on ggplot .... OR figure out how to plot means on geom_point:
+
 (2) Repeat as above for buds fallen into bag.
+
 (3) Repeat as above for mean(percent flowering) and max(percent flowering) and min(percent flowering) ... so you'll need to calculate each of these at the individual level before plotting or doing any stats.
+
 (4) Repeat as above for stem length change.
+
 (5) Repeat as above for leaf number change.
