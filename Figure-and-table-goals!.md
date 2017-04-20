@@ -32,7 +32,7 @@ Dotplot and boxplots by treatment.
 
 ## Update as of 20 April 2017
 
-See chambgraphs.R notes ...
+### See chambgraphs.R notes ...
 
 (1) Update figure noted as (a) with:
 
@@ -53,3 +53,5 @@ Try to extract means from model and plot on ggplot .... OR figure out how to plo
 (4) Repeat as above for stem length change.
 
 (5) Repeat as above for leaf number change.
+
+### Figure out how to visualize differences between stems in flowering, caps, stem, leaves etc.
