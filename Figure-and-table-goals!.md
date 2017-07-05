@@ -12,7 +12,11 @@ But first we need to figure out which data are best to show this. So:
 
 3. bagbuds (try mean across two stems, with na.rm=TRUE)
 
-4. perflowering as measured by vFcount and vFexpec (try mean across two stems, with na.rm=TRUE) ... need to complete code in Flowgraphs that Lizzie started to get these estimates into percents. 
+4. perflowering as measured by vFcount and vFexpec (try mean across two stems, with na.rm=TRUE) ... need to complete code in Flowgraphs that Lizzie started to get these estimates into percents....not the best measures so do not present.
+
+5. growth metrics: leaf number and stem length changes
+
+6. Soil moisture 
 
 For each of these make a simple dotplot or boxplot (see ggplot) of each by treatment. 
 
