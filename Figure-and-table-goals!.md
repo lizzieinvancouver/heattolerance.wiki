@@ -1,5 +1,5 @@
 ## Table of varieties we worked on 
-Give: Variety name // number of individuals (n) // how many of those flowered? // mean BB date // mean flowering date // in experiment? (yes/no column)
+Give: Variety name // number of individuals (n) // how many of those flowered? // mean BB date (EL 7) // mean flowering date (skip, unless we have a lot of plants that did not go into experiment that flowered in greenhouse) // in experiment? (yes/no column)
 
 ... as a start we could make this in a csv file or Excel file. Focus only on the ones we would have included in experiment (see list in heattol_vars.xls). 
 
