@@ -1,8 +1,8 @@
 ## Decide on journal ... 
 ## Thoughts on where to submit
-- Agronomy (?) has a special issue, articles are due 31 May 2018. [More info here.](http://www.mdpi.com/si/agronomy/climate-agriculture)
 - [Oeno One](http://oeno-one.eu/indexub)
 - [VITIS](https://ojs.openagrar.de/index.php/VITIS/index)
+- Agronomy (?) has a special issue, articles are due 31 May 2018. [More info here.](http://www.mdpi.com/si/agronomy/climate-agriculture)
 
 ## Notes from chatting with Iñaki on 13 Feb 2017:
 
