@@ -10,13 +10,12 @@ But first we need to figure out which data are best to show this. So:
 
 2. percflow (try mean across two stems, with na.rm=TRUE)
 
-3. caps (try mean across two stems, with na.rm=TRUE)
+3. bagbuds (try mean across two stems, with na.rm=TRUE)
 
-4. bagbuds (try mean across two stems, with na.rm=TRUE)
-
-5. Soil moisture (last or first figure?)
+4. Soil moisture (last or first figure?)
 
 SKIPPING: perflowering as measured by vFcount and vFexpec (try mean across two stems, with na.rm=TRUE) ... need to complete code in Flowgraphs that Lizzie started to get these estimates into percents....not the best measures so do not present.
+Also skipping caps.  Flower buds were different sizes, so flowering data better seen in percent flowering and bagged buds. Could consider adding back in if needed for comparison to bagged buds and/or combine the two into total successful buds.
 
 For each of these make a simple dotplot or boxplot (see ggplot) of each by treatment. 
 
