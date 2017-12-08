@@ -3,6 +3,8 @@
 - [Oeno One](http://oeno-one.eu/indexub) ... 7500 word limit, no more than 6 tables and figures, 40 references
 - [VITIS](https://ojs.openagrar.de/index.php/VITIS/index), [for authors link](https://ojs.openagrar.de/index.php/VITIS/about/submissions#authorGuidelines) ... they want a final 8 pages ... we think is about 32000 characters for a regular article (8 pages), we think that's about 5-6K words if you had no figures! Hey, but they are free!
 - Agronomy (?) has a special issue, articles are due 31 May 2018. [More info here.](http://www.mdpi.com/si/agronomy/climate-agriculture)
+- Andy Walker also suggested considering a short report for either Vitis or AVJ (though he said AJV can be very picky sometimes, or totally not some other times), we should also check if OenoONE does short reports.
+- Andy also suggested checking out [Catalyst](http://www.asevcatalyst.org/)
 
 ## Notes from chatting with Iñaki on 13 Feb 2017:
 
