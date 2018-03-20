@@ -5,6 +5,7 @@
 - Agronomy (?) has a special issue, articles are due 31 May 2018. [More info here.](http://www.mdpi.com/si/agronomy/climate-agriculture)
 - Andy Walker also suggested considering a short report for either Vitis or AVJ (though he said AJV can be very picky sometimes, or totally not some other times), we should also check if OenoONE does short reports.
 - Andy also suggested checking out [Catalyst](http://www.asevcatalyst.org/)
+- As of January 2018 Andy Walker suggested: Submit to Catalyst, then Vitis, then Sciencia Horticulturae, could also try it as a mini-review/concept paper (at AJV, the journal for ASEV) or submit it as a conference proceeding (Giesco 2019?)
 
 ## Notes from chatting with Iñaki on 13 Feb 2017:
 
